@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amizhdhan T — Portfolio</title>
+  <link rel="stylesheet" href="styles.css"/>
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+    // TODO: replace with your EmailJS Public Key
+    (function(){ emailjs.init("YOUR_PUBLIC_KEY"); })();
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Amizhdhan <span>T</span></a>
+      <ul class="menu">
+        <li><a href="#home" >Home</a></li>
+        <li><a href="#about" >About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <img src="me3.png" alt="Amizhdhan T" class="profile-photo"/>
+      <h1>Hello, I’m <span>Amizhdhan T</span></h1>
+      <p class="tagline">UI/UX Designer • Frontend Developer • Python Developer</p>
+      <div class="btn-group">
+        <a href="cvamizx.pdf" download class="btn">Download CV</a>
+        <a href="#contact" class="btn hire">Hire Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section container">
+    <h2>About Me</h2>
+    <img src="me3.png" alt="Amizhdhan" class="profile-photo"/>
+    <p class="about-line">I’m pursuing at <strong>Annamalai University</strong></p>
+    <p class="about-line">B.E. CSE</p>
+    <p class="about-text">
+      I’m passionate about blending creativity and coding — designing user-friendly
+      interfaces and building efficient software solutions.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section container">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card" data-skill="uiux">
+        <h3>UI/UX Design</h3>
+        <div class="skill-info">
+          <p>I craft intuitive and user-friendly UI/UX designs that transform ideas into engaging digital experiences.</p>
+          <p><strong>Tools:</strong> Figma, Canva</p>
+        </div>
+      </div>
+      <div class="skill-card" data-skill="frontend">
+        <h3>Frontend Developer</h3>
+        <div class="skill-info">
+          <p>I build responsive and visually appealing websites that bring designs to life with clean and efficient code.</p>
+          <p><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+        </div>
+      </div>
+      <div class="skill-card" data-skill="python">
+        <h3>Python Developer</h3>
+        <div class="skill-info">
+          <p>I develop Python applications for automation, problem-solving, and backend logic with efficiency.</p>
+          <p><strong>Tools:</strong> Python, Flask</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section container">
+    <h2>Projects</h2>
+    <div class="projects-showcase">
+      <div class="project-card active" data-skill="uiux">
+        <img src="uiux2.png" alt="UI/UX Project"/>
+        <h3>UI/UX Design</h3>
+      </div>
+      <div class="project-card" data-skill="frontend">
+        <img src="front.png" alt="Frontend Project"/>
+        <h3>Frontend Development</h3>
+      </div>
+      <div class="project-card" data-skill="python">
+        <img src="python.png" alt="Python Project"/>
+        <h3>Python Development</h3>
+      </div>
+    </div>
+  </section>
+
+<!-- Contact -->
+<section id="contact" class="section container">
+  <h2>Contact Me</h2>
+  
+  <!-- Contact Form -->
+  <form id="contact-form" class="contact-form">
+    <label for="name">Name</label>
+    <input id="name" name="user_name" type="text" required />
+
+    <label for="email">Email</label>
+    <input id="email" name="user_email" type="email" required />
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <div class="form-buttons">
+      <button type="submit" class="btn">Send Message</button>
+      <button type="reset" class="btn reset">Reset</button>
+    </div>
+    <p id="form-status" aria-live="polite"></p>
+  </form>
+
+  <!-- Direct Contact Info -->
+  <div class="contact-info">
+    <p><strong>Email:</strong> <a href="mailto:amizhdhanofficial@gmail.com">amizhdhanofficial@gmail.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+91 7397 691 170">+91 7397 691 170</a></p>
+    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/amizh2005/" target="_blank">amizhdhan</a></p>
+    <p><strong>Instagram:</strong> <a href="https://www.instagram.com/amizhdhan___/" target="_blank">@amizhdhan</a></p>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Amizhdhan T — All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
